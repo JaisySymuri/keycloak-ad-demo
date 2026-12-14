@@ -1,0 +1,33 @@
+# --- Secrets: never commit ---
+# Client secrets and session secret (templates .env.example are committed)
+.env
+.env.*
+!.env.example
+# Private keys, keystores, Kerberos keytabs
+*.key
+*.p12
+*.pfx
+*.jks
+*.keytab
+
+# --- App libraries and build output (restored by npm ci / composer install / mvn package) ---
+apps/node/node_modules/
+apps/php/vendor/
+apps/java/target/
+node_modules/
+vendor/
+target/
+
+# --- Runtime data ---
+# PHP sessions and back-channel sid map
+apps/php/var/
+# App output from the run scripts
+logs/
+*.log
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

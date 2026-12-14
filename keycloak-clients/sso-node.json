@@ -1,0 +1,28 @@
+{
+  "clientId": "sso-node",
+  "name": "SSO test - Node.js",
+  "description": "SSO test app at http://192.168.1.167:3001 (keycloak-demo-webapp)",
+  "protocol": "openid-connect",
+  "enabled": true,
+  "alwaysDisplayInConsole": false,
+  "publicClient": false,
+  "clientAuthenticatorType": "client-secret",
+  "standardFlowEnabled": true,
+  "implicitFlowEnabled": false,
+  "directAccessGrantsEnabled": false,
+  "serviceAccountsEnabled": false,
+  "rootUrl": "http://192.168.1.167:3001",
+  "baseUrl": "/",
+  "redirectUris": [
+    "http://192.168.1.167:3001/callback"
+  ],
+  "webOrigins": [],
+  "frontchannelLogout": false,
+  "attributes": {
+    "pkce.code.challenge.method": "S256",
+    "post.logout.redirect.uris": "http://192.168.1.167:3001/",
+    "backchannel.logout.url": "http://192.168.1.167:3001/backchannel-logout",
+    "backchannel.logout.session.required": "true",
+    "backchannel.logout.revoke.offline.tokens": "false"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "clientId": "sso-php",
+  "name": "SSO test - PHP",
+  "description": "SSO test app at http://192.168.1.167:8082 (keycloak-demo-webapp)",
+  "protocol": "openid-connect",
+  "enabled": true,
+  "alwaysDisplayInConsole": false,
+  "publicClient": false,
+  "clientAuthenticatorType": "client-secret",
+  "standardFlowEnabled": true,
+  "implicitFlowEnabled": false,
+  "directAccessGrantsEnabled": false,
+  "serviceAccountsEnabled": false,
+  "rootUrl": "http://192.168.1.167:8082",
+  "baseUrl": "/",
+  "redirectUris": [
+    "http://192.168.1.167:8082/login.php"
+  ],
+  "webOrigins": [],
+  "frontchannelLogout": false,
+  "attributes": {
+    "pkce.code.challenge.method": "S256",
+    "post.logout.redirect.uris": "http://192.168.1.167:8082/",
+    "backchannel.logout.url": "http://192.168.1.167:8082/backchannel-logout.php",
+    "backchannel.logout.session.required": "true",
+    "backchannel.logout.revoke.offline.tokens": "false"
+  }
+}

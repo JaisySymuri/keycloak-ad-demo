@@ -1,0 +1,28 @@
+{
+  "clientId": "sso-java",
+  "name": "SSO test - Java",
+  "description": "SSO test app at http://192.168.1.167:8081 (keycloak-demo-webapp)",
+  "protocol": "openid-connect",
+  "enabled": true,
+  "alwaysDisplayInConsole": false,
+  "publicClient": false,
+  "clientAuthenticatorType": "client-secret",
+  "standardFlowEnabled": true,
+  "implicitFlowEnabled": false,
+  "directAccessGrantsEnabled": false,
+  "serviceAccountsEnabled": false,
+  "rootUrl": "http://192.168.1.167:8081",
+  "baseUrl": "/",
+  "redirectUris": [
+    "http://192.168.1.167:8081/login/oauth2/code/keycloak"
+  ],
+  "webOrigins": [],
+  "frontchannelLogout": false,
+  "attributes": {
+    "pkce.code.challenge.method": "S256",
+    "post.logout.redirect.uris": "http://192.168.1.167:8081/",
+    "backchannel.logout.url": "http://192.168.1.167:8081/logout/connect/back-channel/keycloak",
+    "backchannel.logout.session.required": "true",
+    "backchannel.logout.revoke.offline.tokens": "false"
+  }
+}
